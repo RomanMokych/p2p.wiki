@@ -14,9 +14,9 @@ p2p program complex will have next functionality:
 * ability to unpublish file;
 * ability to view published files of the server;
 * ability to download published file from the server to client;
-* ability to view progress of the file downloading process on client and on server;
-* ability to cancel file downloading progress on the client;
-* ability to download several files from several serves in ones;
+* ability to view progress of the file downloading process (FDP) on client and on server;
+* ability to cancel FDP on the client;
+* ability to ability to start several FDP on one client/server;
 * ability to download folders (with all its content);
 * ability to recovery interrupted file transfer (in case of network issues or some other reconnect);
 
@@ -24,4 +24,16 @@ Optional requirements:
 * authentication;
 * permissions of the accounts;
 * encryption of the communications between client-server-broker;
-* compressing of the sent data.
+* compressing of the sent data;
+* priorities of the file downloads;
+* rules/restrictions for the network usage;
+
+# Components
+
+There should be next components (details will be provided):
+* Broker - command line tool.
+* Client - command line tool. 
+* Server - command line tool. 
+* Server Monitor - iOS app.  
+* Broker Monitor - Web Site.
+* Client + Server - desktop Qt App.
